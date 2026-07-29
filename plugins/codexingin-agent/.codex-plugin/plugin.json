@@ -1,0 +1,28 @@
+{
+  "name": "codexingin-agent",
+  "version": "0.1.0",
+  "description": "Graph-relational orchestration for surgical, verified code changes",
+  "author": {
+    "name": "Xananthium",
+    "url": "https://github.com/Xananthium"
+  },
+  "homepage": "https://github.com/Xananthium/CodexinginAgent",
+  "repository": "https://github.com/Xananthium/CodexinginAgent",
+  "license": "MIT",
+  "keywords": ["codex", "graph-relational", "multi-agent", "minimal-diff"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codexingin Agent",
+    "shortDescription": "Map relationships, then make the smallest safe change.",
+    "longDescription": "A Codex-native adaptation of Graph-Relational Coding Agents: map symbols and dependencies, reuse existing seams, parallelize independent work, and reconcile through verified minimal diffs.",
+    "developerName": "Xananthium",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/Xananthium/CodexinginAgent",
+    "defaultPrompt": [
+      "Map this codebase and make the smallest verified change.",
+      "Find the existing seam for this behavior before adding code.",
+      "Build a dependency graph and parallelize only independent work."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "xananthium",
+  "interface": {
+    "displayName": "Xananthium"
+  },
+  "plugins": [
+    {
+      "name": "codexingin-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codexingin-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

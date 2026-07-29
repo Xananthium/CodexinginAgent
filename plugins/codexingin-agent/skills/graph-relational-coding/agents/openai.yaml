@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graph-Relational Coding"
+  short_description: "Map relationships, then make surgical changes"
+  default_prompt: "Use $graph-relational-coding to map this codebase and implement the smallest verified change."
