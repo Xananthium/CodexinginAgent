@@ -72,7 +72,14 @@ If those exist, extend or query them. Do not duplicate them in SQLite.
 
 For Paperclip, use its issue API and blocker relations for orchestration. Keep a
 separate map/code asset graph only for domain relationships that issues cannot
-represent.
+represent. Key those relations by issue ID; never mirror issue status,
+assignment, blockers, or wakeups into the graph store.
+
+Consume ready/wakeup events from the task authority, claim work with its
+conditional or atomic assignment seam, and return completed/blocked transitions
+through that same authority. Verify a dependency fixture with concurrent claims:
+one owner wins, blocked work never dispatches, and completing a prerequisite
+wakes each dependent exactly once.
 
 ## Incremental ingest
 

@@ -1,6 +1,6 @@
 {
   "name": "codexingin-agent",
-  "version": "0.1.0",
+  "version": "0.1.0+codex.20260729222917",
   "description": "Graph-relational orchestration for surgical, verified code changes",
   "author": {
     "name": "Xananthium",
@@ -9,7 +9,12 @@
   "homepage": "https://github.com/Xananthium/CodexinginAgent",
   "repository": "https://github.com/Xananthium/CodexinginAgent",
   "license": "MIT",
-  "keywords": ["codex", "graph-relational", "multi-agent", "minimal-diff"],
+  "keywords": [
+    "codex",
+    "graph-relational",
+    "multi-agent",
+    "minimal-diff"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Codexingin Agent",
@@ -17,7 +22,10 @@
     "longDescription": "A Codex-native adaptation of Graph-Relational Coding Agents: map symbols and dependencies, reuse existing seams, parallelize independent work, and reconcile through verified minimal diffs.",
     "developerName": "Xananthium",
     "category": "Productivity",
-    "capabilities": ["Interactive", "Write"],
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
     "websiteURL": "https://github.com/Xananthium/CodexinginAgent",
     "defaultPrompt": [
       "Map this codebase and make the smallest verified change.",
