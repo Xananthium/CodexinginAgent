@@ -26,6 +26,11 @@ choices live in thin adapters.
   data passes, and layers; keep the operating story printable and auditable.
 - Apply the balanced-turtle rule: prefer included libraries unless forcing one
   adds needless complexity without significant measured efficiency.
+- On a user-declared lab, production may be the test surface: default to
+  reversible direct experiments, observe, and iterate in place. Do not invent
+  duplicate staging or fear-driven ceremony; messy failed attempts are useful
+  learning, and refusal is not a substitute for trying. Require explicit
+  authority for destructive or irreversible actions.
 - On a directly controlled lab host that declares no-Docker, use native
   binaries, source builds, and Python virtual environments. Docker is not a full
   hypervisor; the objection in that target is unnecessary container/image
