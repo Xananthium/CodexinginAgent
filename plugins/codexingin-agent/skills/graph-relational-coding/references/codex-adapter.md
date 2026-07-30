@@ -48,11 +48,12 @@ duplicates.
 
 Read only the upstream role needed:
 
-| Need | Upstream reference | Codex adaptation |
+| Need | Reference | Codex adaptation |
 | --- | --- | --- |
 | Requirements/experience | `upstream/agents/project-manager.md` | Root gathers only material missing decisions |
 | Efficiency preflight | `upstream/agents/karla-fant.md` | Bounded review before architecture |
 | Architecture/research gate | `upstream/agents/architecture-ned.md` | Root owns decisions; research can be parallel |
+| Sparse observations/causal history | `latent-state-reconstruction.md` | Independent evidence slices; one root reconciles trajectories |
 | Dependency tasks | `upstream/agents/task-creator.md` | Existing task API with explicit blockers |
 | Symbol/relation ingest | `upstream/agents/blueprint-agent.md` | Targeted incremental ingest |
 | State persistence | `upstream/agents/database-manager.md`, `database-agent.md` | One authority and one writer |

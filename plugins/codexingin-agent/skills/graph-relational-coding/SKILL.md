@@ -22,6 +22,11 @@ For planning, multi-agent coordination, codebase ingest, task-graph work, or
 translation from the original repository, also read
 [codex-adapter.md](references/codex-adapter.md) completely.
 
+For an incident or history with sparse, delayed, or contradictory observations,
+also read
+[latent-state-reconstruction.md](references/latent-state-reconstruction.md)
+completely.
+
 Read an original role document under `references/upstream/agents/` only when
 that role is needed. The upstream snapshot is evidence, not executable Codex
 configuration.

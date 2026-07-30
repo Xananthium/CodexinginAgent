@@ -40,6 +40,28 @@ CodexinginAgent is the Codex-native adaptation of
 [Xananthium/Graph-Relational-Coding-Agents](https://github.com/Xananthium/Graph-Relational-Coding-Agents).
 It packages one reusable skill: `$graph-relational-coding`.
 
+## The lake keeps its dimensions
+
+A log is a thin slice through a living machine.
+
+```text
+             hidden state z(t) in R^D
+                       |
+        projection pi_k: R^D -> R^d
+                       |
+             one observable slice y_k
+```
+
+The slice is evidence. It is not the lake, and two slices are not the event
+between them. CodexinginAgent keeps competing histories alive, asks which next
+observation would split them, and refuses to promote a convenient transition
+into a cause.
+
+Research gets two jars of honey: a primary paper joined to the repository that
+claims to embody it. The paper tells us which dimensions should be present.
+The code, license, maintenance, and live result tell us which dimensions
+survived contact with reality. Their difference is often the missing data.
+
 ## The Hacker's Path
 
 Never reinvent a linked list.
@@ -127,6 +149,7 @@ plugins/codexingin-agent/
     agents/openai.yaml
     references/
       codex-adapter.md
+      latent-state-reconstruction.md
       minimal-intervention.md
       upstream/
 ```
