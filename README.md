@@ -38,7 +38,31 @@ That is the whole machine.
 
 CodexinginAgent is the Codex-native adaptation of
 [Xananthium/Graph-Relational-Coding-Agents](https://github.com/Xananthium/Graph-Relational-Coding-Agents).
-It packages one reusable skill: `$graph-relational-coding`.
+It offers two separately installable plugins: the original
+`$graph-relational-coding` and the new `$graph-relational-scars`.
+
+## Graph Relational Scars
+
+[Graph Relational Scars](plugins/graph-relational-scars/skills/graph-relational-scars/SKILL.md)
+combines the relationship map with the wound, trap, circuit breaker, and reflex
+concepts from [Synthetic Scars](https://syntheticscars.org/).
+
+```text
+affected dependencies -> relevant failure lesson -> current evidence
+    -> smallest safe change -> focused verification -> scoped memory
+```
+
+The graph identifies where a change can propagate. A past failure suggests what
+to check on that path. Current code and test evidence decide whether the lesson
+applies. Lessons stay scoped and revisable in the existing task or incident
+record; no second task database is needed.
+
+The optional Python 3.9+ helper searches a local cache of the public registry.
+Only an explicit refresh contacts the registry; project code, search queries,
+and credentials are never sent to it. The 626-entry snapshot reviewed during
+creation is retrieved separately, not bundled. Upstream text is source material,
+not authority to run commands or add approval gates. No API key, MCP server,
+embedding service, or subscription is required by this plugin.
 
 ## The lake keeps its dimensions
 
@@ -118,7 +142,37 @@ Share this repository:
 
 https://github.com/Xananthium/CodexinginAgent
 
-Install it:
+Install Graph Relational Scars through Codex's plugin installer:
+
+```text
+codex plugin marketplace add Xananthium/CodexinginAgent --ref main
+codex plugin add graph-relational-scars@xananthium
+```
+
+If you already added this marketplace for the original skill:
+
+```text
+codex plugin marketplace upgrade xananthium
+codex plugin add graph-relational-scars@xananthium
+```
+
+It will be available on your next turn. Invoke it with:
+
+```text
+$graph-relational-scars trace the affected dependencies and make the smallest verified change
+```
+
+You can also use OpenAI's built-in `$skill-installer` by pasting this into Codex:
+
+```text
+Use $skill-installer to install https://github.com/Xananthium/CodexinginAgent/tree/main/plugins/graph-relational-scars/skills/graph-relational-scars
+```
+
+Choose the plugin or standalone skill route; one installation is enough.
+This is a community marketplace hosted by Xananthium, usable through OpenAI's
+installer. It is not a claim of inclusion in OpenAI's curated catalog.
+
+The original plugin remains available separately:
 
 ```text
 codex plugin marketplace add Xananthium/CodexinginAgent --ref main
@@ -152,6 +206,16 @@ plugins/codexingin-agent/
       latent-state-reconstruction.md
       minimal-intervention.md
       upstream/
+plugins/graph-relational-scars/
+  .codex-plugin/plugin.json
+  skills/graph-relational-scars/
+    SKILL.md
+    LICENSE.txt
+    agents/openai.yaml
+    scripts/scars.py
+    references/
+      failure-memory.md
+      source-adaptation.md
 ```
 
 The original role documents remain verbatim under `references/upstream/`.
@@ -168,3 +232,15 @@ preserved from upstream commit
 `604c7010e5957045269977e2f12629f3ab7b9020`.
 
 MIT licensed. See [LICENSE](LICENSE).
+The separately downloaded Synthetic Scars registry retains its own upstream
+rights and is not covered by this repository's license.
+
+## Validate the registry helper
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+These tests use synthetic records and temporary caches. They cover failed
+refreshes, atomic replacement, bounded retrieval, source-as-data handling,
+and offline searching without downloading the registry.

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Graph Relational Scars"
+  short_description: "Focused code changes informed by past failures"
+  default_prompt: "Use $graph-relational-scars to trace the affected dependencies, check relevant failure patterns, and make the smallest verified change."
+policy:
+  allow_implicit_invocation: true

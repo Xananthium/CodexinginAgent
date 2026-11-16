@@ -1,0 +1,26 @@
+{
+  "name": "graph-relational-scars",
+  "version": "1.0.0",
+  "description": "Graph-relational coding with scoped failure lessons from Synthetic Scars",
+  "author": {
+    "name": "Xananthium",
+    "url": "https://github.com/Xananthium"
+  },
+  "homepage": "https://github.com/Xananthium/CodexinginAgent#graph-relational-scars",
+  "repository": "https://github.com/Xananthium/CodexinginAgent",
+  "license": "MIT",
+  "keywords": ["codex", "graph-relational", "failure-memory", "synthetic-scars", "minimal-diff"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Graph Relational Scars",
+    "shortDescription": "Focused code changes informed by past failures.",
+    "longDescription": "Trace the affected dependencies, retrieve relevant failure lessons, bind each lesson to current evidence, and make the smallest verified change. Includes a local Python registry search helper with explicit refresh.",
+    "developerName": "Xananthium",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/Xananthium/CodexinginAgent#graph-relational-scars",
+    "defaultPrompt": [
+      "Use $graph-relational-scars to map this change, check relevant failure patterns, and verify the smallest safe fix."
+    ]
+  }
+}
